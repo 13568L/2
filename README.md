@@ -1,7 +1,8 @@
-# 2
-ds really
 {
-  "name": "my-plugin",
+  "name": "my-plugin-workspace",
   "version": "1.0.0",
-  "description": "test plugin"
+  "private": true,
+  "workspaces": [
+    "packages/*"
+  ]
 }
